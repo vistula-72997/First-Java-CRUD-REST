@@ -96,10 +96,10 @@ public class CustomerController {
                 || c.getEmail() == null || c.getEmail().isBlank();
     }
     @GetMapping("/statistics")
-public ResponseEntity> getStatistics() {
-    return ResponseEntity.ok(Map.of(
-        "totalCustomers", storage.size(),
-        "contributorStudentId", "73959"
-    ));
-}
+    public ResponseEntity getStatistics() {
+        return ResponseEntity.ok(Map.of(
+                "totalCustomers", storage.size(),
+                "contributorStudentId", "73959"
+        ));
+    }
 }
