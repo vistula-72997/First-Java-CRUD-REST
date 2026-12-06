@@ -19,7 +19,6 @@ public class CustomerController {
     private final AtomicLong idGenerator = new AtomicLong(1);
 
     public CustomerController() {
-        // Стартовые данные, чтобы GET /api/customers сразу что-то возвращал
         saveInitial(new Customer(null, "John", "Doe", "john.doe@example.com"));
         saveInitial(new Customer(null, "Anna", "Smith", "anna.smith@example.com"));
     }
